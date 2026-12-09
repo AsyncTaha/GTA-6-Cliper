@@ -1,0 +1,4 @@
+﻿review_priority,segment_id,start_hms,start_seconds,end_seconds,ai_status,evidence_basis,ai_suggested_label,ai_overall_confidence,fields_prefilled,fields_withheld,timing_flags,needs_human_verification
+3,SAMPLE_fixture1_00000_00020,0:00:00,0,20,NO_AI_ANALYSIS,transcript+visual,,,,,,watch the clip and annotate from scratch
+3,SAMPLE_fixture1_00010_00030,0:00:10,10,30,NO_AI_ANALYSIS,transcript+visual,,,,,,watch the clip and annotate from scratch
+3,SAMPLE_fixture1_00020_00040,0:00:20,20,40,NO_AI_ANALYSIS,transcript+visual,,,,,,watch the clip and annotate from scratch

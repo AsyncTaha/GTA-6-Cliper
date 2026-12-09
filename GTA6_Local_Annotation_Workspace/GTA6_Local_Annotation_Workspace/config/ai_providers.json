@@ -1,0 +1,34 @@
+{
+  "_note": "API keys are stored only in environment variables, never in this file.",
+  "default_provider": "gemini_native",
+  "providers": {
+    "none": {
+      "description": "No AI analysis."
+    },
+    "pack": {
+      "description": "Exports prompt and frames for manual AI analysis.",
+      "output_dir": "work/ai_packs"
+    },
+    "ollama": {
+      "description": "Local Ollama provider.",
+      "base_url": "http://127.0.0.1:11434",
+      "model": "",
+      "timeout_seconds": 900,
+      "num_ctx": 4096
+    },
+    "openai_compat": {
+      "description": "OpenAI-compatible provider.",
+      "base_url": "http://127.0.0.1:1234/v1",
+      "model": "",
+      "api_key_env": "",
+      "timeout_seconds": 900,
+      "json_mode": false
+    },
+    "gemini_native": {
+      "description": "Google Gemini native API with image-frame support.",
+      "model": "gemini-3.5-flash-lite",
+      "api_key_env": "GEMINI_API_KEY",
+      "timeout_seconds": 900
+    }
+  }
+}

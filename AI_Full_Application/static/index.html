@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GTA 6 AI Viral Stream Clipper | Auto Shorts & Reels Generator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Outfit:wght@600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-layout">
+        <!-- Top Navigation -->
+        <header class="navbar">
+            <div class="nav-brand">
+                <div class="brand-logo">
+                    <span class="logo-gta">VI</span>
+                    <i class="fa-solid fa-bolt-lightning bolt-icon"></i>
+                </div>
+                <div class="brand-text">
+                    <h1>GTA 6 <span class="gradient-text">VIRAL CLIPPER</span></h1>
+                    <span class="badge-pro">AI POWERED</span>
+                </div>
+            </div>
+            <div class="nav-actions">
+                <div class="system-stats">
+                    <span class="stat-pill"><i class="fa-solid fa-microchip"></i> 8GB Optimized</span>
+                    <span class="stat-pill"><i class="fa-solid fa-film"></i> 9:16 Shorts Ready</span>
+                </div>
+                <button id="btn-download-all" class="btn btn-primary glow-button hidden" onclick="downloadAllClips()">
+                    <i class="fa-solid fa-cloud-arrow-down"></i> Download All Clips (.ZIP)
+                </button>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-container">
+            <!-- Left Config & Ingestion Column -->
+            <section class="control-panel">
+                <div class="panel-card source-card">
+                    <div class="card-header">
+                        <h2><i class="fa-solid fa-video"></i> Source Stream / Video</h2>
+                        <span class="subtext">Select or upload your GTA 6 livestream recording</span>
+                    </div>
+
+                    <!-- Source Tabs -->
+                    <div class="tab-group">
+                        <button class="tab-btn active" onclick="switchSourceTab('local')">
+                            <i class="fa-solid fa-folder-open"></i> Local File
+                        </button>
+                        <button class="tab-btn" onclick="switchSourceTab('youtube')">
+                            <i class="fa-brands fa-youtube"></i> YouTube URL
+                        </button>
+                        <button class="tab-btn" onclick="switchSourceTab('upload')">
+                            <i class="fa-solid fa-arrow-up-from-bracket"></i> Upload
+                        </button>
+                    </div>
+
+                    <!-- Local Video Tab -->
+                    <div id="tab-local" class="tab-content active">
+                        <div class="input-field-group">
+                            <label>File Path:</label>
+                            <input type="text" id="local-file-input" class="text-input" placeholder="C:\path\to\your\video.mp4">
+                        </div>
+                    </div>
+
+                    <!-- YouTube Tab -->
+                    <div id="tab-youtube" class="tab-content">
+                        <div class="input-field-group">
+                            <label>YouTube Video / Stream URL:</label>
+                            <input type="text" id="youtube-url-input" class="text-input" placeholder="https://www.youtube.com/watch?v=...">
+                            <span class="hint-text"><i class="fa-solid fa-info-circle"></i> Automatically downloaded in best 1080p stream quality.</span>
+                        </div>
+                    </div>
+
+                    <!-- Upload Tab -->
+                    <div id="tab-upload" class="tab-content">
+                        <div class="drop-zone" id="drop-zone" onclick="document.getElementById('file-upload').click()">
+                            <i class="fa-solid fa-cloud-arrow-up drop-icon"></i>
+                            <p><strong>Click to browse</strong> or drag & drop video</p>
+                            <span class="drop-hint">MP4, MKV, MOV up to 4GB</span>
+                            <input type="file" id="file-upload" accept="video/*" style="display:none;" onchange="handleFileUpload(event)">
+                        </div>
+                        <div id="upload-status" class="upload-status-text"></div>
+                    </div>
+                </div>
+
+                <!-- Settings & Customization Card -->
+                <div class="panel-card settings-card">
+                    <div class="card-header">
+                        <h2><i class="fa-solid fa-sliders"></i> Clip & AI Settings</h2>
+                        <span class="subtext">Fine-tune virality threshold and layout</span>
+                    </div>
+
+                    <div class="settings-grid">
+                        <!-- Min / Max Clips -->
+                        <div class="setting-item">
+                            <div class="setting-label">
+                                <span>Target Clip Count</span>
+                                <span class="val-badge" id="val-clips-display">5 - 8 Clips</span>
+                            </div>
+                            <div class="range-dual">
+                                <label>Min: <input type="number" id="setting-min-clips" min="5" max="15" value="5" class="num-input"></label>
+                                <label>Max: <input type="number" id="setting-max-clips" min="5" max="20" value="8" class="num-input"></label>
+                            </div>
+                            <span class="hint-text">Guaranteed extraction of AT LEAST 5 viral moments.</span>
+                        </div>
+
+                        <!-- Clip Duration -->
+                        <div class="setting-item">
+                            <div class="setting-label">
+                                <span>Clip Duration</span>
+                                <span class="val-badge" id="val-dur-display">25s - 50s</span>
+                            </div>
+                            <div class="range-dual">
+                                <label>Min: <input type="number" id="setting-min-dur" min="15" max="40" value="25" class="num-input">s</label>
+                                <label>Max: <input type="number" id="setting-max-dur" min="30" max="60" value="50" class="num-input">s</label>
+                            </div>
+                            <span class="hint-text">Optimal 30-45s retention for Shorts & TikTok algorithms.</span>
+                        </div>
+
+                        <!-- 9:16 Video Layout -->
+                        <div class="setting-item">
+                            <label class="setting-label">9:16 Vertical Video Framing:</label>
+                            <select id="setting-layout" class="select-input">
+                                <option value="blurred_background" selected>✨ Blurred Background (Shorts Standard)</option>
+                                <option value="smart_center_crop">🎯 Smart 9:16 Center Crop</option>
+                                <option value="split_screen">👤 Split Screen (Facecam + Gameplay)</option>
+                            </select>
+                        </div>
+
+                        <!-- Subtitle Styling Options -->
+                        <div class="setting-item">
+                            <label class="setting-label"><i class="fa-solid fa-closed-captioning"></i> Subtitle Styling & Animation:</label>
+                            <select id="setting-subtitle-style" class="select-input">
+                                <option value="yellow" selected>⚡ Shorts Neon Yellow (Word-by-Word Highlight)</option>
+                                <option value="green">🟢 TikTok Electric Green</option>
+                                <option value="cyan">💎 Vice City Electric Cyan</option>
+                                <option value="pink">🌸 Neon Vice Pink</option>
+                                <option value="white">⚪ Clean Minimalist White</option>
+                            </select>
+                        </div>
+
+                        <div class="setting-item">
+                            <div class="setting-label">
+                                <span>Subtitle Font Size</span>
+                                <span class="val-badge" id="val-font-display">64 pt</span>
+                            </div>
+                            <div class="range-dual">
+                                <label style="width:100%;">Size: 
+                                    <select id="setting-subtitle-size" class="select-input" style="padding:6px 10px; font-size:12px;">
+                                        <option value="54">Medium (54 pt)</option>
+                                        <option value="64" selected>Large (64 pt - Recommended)</option>
+                                        <option value="74">Extra Large (74 pt - High Impact)</option>
+                                    </select>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Whisper Model -->
+                        <div class="setting-item">
+                            <label class="setting-label">Whisper Transcription Model:</label>
+                            <select id="setting-whisper" class="select-input">
+                                <option value="tiny" selected>⚡ Tiny (Ultra-Fast, ~150MB RAM)</option>
+                                <option value="base">🧠 Base (Higher Accuracy, ~300MB RAM)</option>
+                            </select>
+                        </div>
+
+                        <!-- Gemini API Key (Optional) -->
+                        <div class="setting-item">
+                            <label class="setting-label">Gemini API Key (Optional):</label>
+                            <input type="password" id="setting-gemini-key" class="text-input" placeholder="AIzaSy... (leave blank for built-in AI)">
+                            <span class="hint-text">Uses built-in neural NLP heuristics if no key is entered.</span>
+                        </div>
+                    </div>
+
+                    <!-- Action Button -->
+                    <button id="btn-start-analysis" class="btn btn-action glow-action" onclick="startClipping()">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i> Discover & Render Viral Clips
+                    </button>
+                </div>
+            </section>
+
+            <!-- Right Workspace & Results Column -->
+            <section class="workspace-panel">
+                <!-- Progress HUD (Visible when processing) -->
+                <div id="progress-hud" class="panel-card hud-card hidden">
+                    <div class="hud-top">
+                        <div class="hud-title">
+                            <div class="spinner"></div>
+                            <div>
+                                <h3 id="hud-stage-name">Extracting Video Dynamics...</h3>
+                                <p id="hud-stage-msg" class="hud-sub">Analyzing audio frequencies and scene cuts</p>
+                            </div>
+                        </div>
+                        <div class="hud-percent" id="hud-percent-text">0%</div>
+                    </div>
+
+                    <div class="progress-bar-track">
+                        <div class="progress-bar-fill" id="progress-fill" style="width: 0%;"></div>
+                    </div>
+
+                    <!-- Steps Timeline -->
+                    <div class="pipeline-steps">
+                        <div class="step-badge" id="step-1"><i class="fa-solid fa-volume-high"></i> Audio Dynamics</div>
+                        <div class="step-badge" id="step-2"><i class="fa-solid fa-camera"></i> Visual Motion</div>
+                        <div class="step-badge" id="step-3"><i class="fa-solid fa-comment-dots"></i> Whisper Speech</div>
+                        <div class="step-badge" id="step-4"><i class="fa-solid fa-fire"></i> Virality Ranking</div>
+                        <div class="step-badge" id="step-5"><i class="fa-solid fa-mobile-screen"></i> 9:16 Rendering</div>
+                    </div>
+
+                    <!-- Terminal Logs Accordion -->
+                    <div class="logs-container">
+                        <div class="logs-header" onclick="toggleLogs()">
+                            <span><i class="fa-solid fa-terminal"></i> Real-time AI Pipeline Activity</span>
+                            <i class="fa-solid fa-chevron-down" id="logs-chevron"></i>
+                        </div>
+                        <div class="logs-body" id="logs-body">
+                            <div class="log-line text-muted">[System] Pipeline ready. Waiting for trigger...</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Empty State Banner -->
+                <div id="empty-state" class="empty-state-box">
+                    <div class="empty-illustration">
+                        <i class="fa-solid fa-film"></i>
+                    </div>
+                    <h2>No Clips Generated Yet</h2>
+                    <p>Enter a local video path, upload a video, or paste a YouTube URL, then click <strong>"Discover & Render Viral Clips"</strong> to get started.</p>
+                </div>
+
+                <!-- Results Grid Showcase -->
+                <div id="results-section" class="hidden">
+                    <div class="results-header">
+                        <div class="results-title-group">
+                            <h2><i class="fa-solid fa-fire-flame-curved text-danger"></i> Discovered Viral Clips</h2>
+                            <span class="badge-count" id="clips-count-badge">0 Clips</span>
+                        </div>
+                        <div class="results-actions">
+                            <span class="text-muted"><i class="fa-solid fa-circle-check text-success"></i> 9:16 1080x1920 • Burned Subtitles</span>
+                        </div>
+                    </div>
+
+                    <div id="clip-selection-notice" class="hidden" style="margin: 10px 0 16px; padding: 10px 14px; border-radius: 8px; background: rgba(234,179,8,0.12); border: 1px solid rgba(234,179,8,0.35); color: #fde68a; font-size: 13px;"></div>
+
+                    <div class="clips-grid" id="clips-grid">
+                        <!-- Dynamically filled with clip cards -->
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Notification Toast -->
+    <div id="toast" class="toast hidden"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>

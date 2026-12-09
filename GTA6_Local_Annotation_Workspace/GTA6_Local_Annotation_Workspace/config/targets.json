@@ -1,0 +1,9 @@
+{
+  "note": "Project thresholds (not a guarantee of model quality). They match GATE in GTA6_Clip_Ranking_Model/code/train_segment_ranker.py - change both together.",
+  "min_labeled_segments": 200,
+  "min_source_videos": 30,
+  "min_classes": 3,
+  "min_per_class": 15,
+  "ideal_labeled_segments": 400,
+  "double_annotation_fraction": 0.10
+}

@@ -1,0 +1,3 @@
+﻿video_key,in_cleaned_dataset,title,creator_name,duration_seconds,duration_source,video_file,transcript_file,source_url,rights_note,notes
+local_6083e04c,false,ymCHX_Dcc-U.en,,1817.3,transcript_last_cue_estimate,C:\Users\devta\Downloads\GTA6_Local_Annotation_Workspace_with_PreAnnotation\GTA6_Local_Annotation_Workspace\inputs\videos\ymCHX_Dcc-U.mp4,C:\Users\devta\Downloads\GTA6_Local_Annotation_Workspace_with_PreAnnotation\GTA6_Local_Annotation_Workspace\inputs\transcripts\ymCHX_Dcc-U.en.srt,,,
+local_ec7a5643,false,ymCHX_Dcc-U,,1820.8,video_file_pyav,C:\Users\devta\Downloads\GTA6_Local_Annotation_Workspace_with_PreAnnotation\GTA6_Local_Annotation_Workspace\inputs\videos\ymCHX_Dcc-U.mp4,,,,

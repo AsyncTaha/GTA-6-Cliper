@@ -1,0 +1,47 @@
+You are helping a human annotator PRE-FILL a review sheet for a GTA 6 gameplay clip candidate. Your output is an UNVERIFIED suggestion; a human will watch the clip and decide. Rules: use ONLY what is visible in the attached frames or written in the transcript below. Do not guess what happens between frames, do not use outside knowledge, do not infer events from keywords. If a field is not supported by the evidence, set its value to null. For every field give basis ('visual' if it comes from the frames, 'transcript' if from the text, 'both'), a confidence between 0 and 1, and a short evidence note. Never claim visual evidence if no frames are attached.
+
+Candidate window: 198.0s to 229.0s (31.0 s long).
+4 still frames from inside the candidate window are attached, at seconds 1.6, 10.8, 20.2, 29.4 from the window start. You cannot see motion or hear audio.
+Transcript (may be machine-generated and wrong):
+[BEFORE 188s] ​​​ ​This is so prettyyy!​ ​​
+[BEFORE 190s] ​​​ ​Dude, like, you're actually ​ ​​ ​​ ​affecting the plants.​ ​​
+[BEFORE 193s] ​​​ ​Now they're gonna think ​ ​​ ​​ ​there's aliens here.​ ​​
+[BEFORE 194s] ​​​ ​hah hee heh!​ ​​
+[BEFORE 195s] ​​​ ​How do I see my inventory?​ ​​
+[BEFORE 196s] ​​​ ​Ooohh!​ ​​
+[IN WINDOW 197s] ​​​ ​Jimmy, take a selfie real quick.​ ​​
+[IN WINDOW 199s] ​​​ ​Nooo WAY!​ ​​
+[IN WINDOW 199s] ​​​ ​R3-- R3 for selfie. ​ ​​ ​​ ​R3 for selfie!​ ​​
+[IN WINDOW 200s] ​​​ ​Wait, wait, wait.​ ​​
+[IN WINDOW 202s] ​​​ ​hah hoOO!​ ​​
+[IN WINDOW 202s] ​​​ ​Yoooo, I can take a selfie?!​ ​​
+[IN WINDOW 202s] ​​​ ​HAHA Haaa!​ ​​
+[IN WINDOW 203s] ​​​ ​Post-rob selfie!​ ​​
+[IN WINDOW 205s] ​​​ ​YoOOo, you can take selfiesss!!​ ​​
+[IN WINDOW 206s] ​​​ ​ahh hAHA!​ ​​
+[IN WINDOW 207s] ​​​ ​Yooo, that's AWESOME!​ ​​
+[IN WINDOW 208s] ​​​ ​Oh, you can see the entire city.​ ​​
+[IN WINDOW 210s] ​​​ ​Honestly, in real life, ​ ​​ ​​ ​I would stop and take a picture.​ ​​
+[IN WINDOW 212s] ​​​ ​That's a screensaver right there, dude.​ ​​
+[IN WINDOW 214s] ​​​ ​Wait, let's look at our photos.​ ​​
+[IN WINDOW 216s] ​​​ ​Yoo, you can see our selfies ​ ​​ ​​ ​from earlier!!​ ​​
+[IN WINDOW 216s] ​​​ ​Selfie timeeee!!​ ​​
+[IN WINDOW 218s] ​​​ ​That's gotta-- That's gotta be one of ​ ​​ ​​ ​the first GTA selfies.​ ​​
+[IN WINDOW 221s] ​​​ ​After exploring for a bit, ​ ​​ ​​ ​we got back to business​ ​​
+[IN WINDOW 224s] ​​​ ​because I wanted to get something cool ​ ​​ ​​ ​at the end of my first 100 hours.​ ​​
+[IN WINDOW 228s] ​​​ ​If we're actually gonna be ​ ​​ ​​ ​able to afford​ ​​
+[AFTER 229s] ​​​ ​the most expensive car ​ ​​ ​​ ​in the game--​ ​​
+[AFTER 231s] ​​​ ​Yeaah?​ ​​
+[AFTER 231s] ​​​ ​We gotta get serious about ​ ​​ ​​ ​making money.​ ​​
+[AFTER 232s] ​​​ ​Here.​ ​​
+[AFTER 233s] ​​​ ​And we can't get caught ​ ​​ ​​ ​by the cops.​ ​​
+[AFTER 234s] ​​​ ​All right, we gotta find our next job.​ ​​
+[AFTER 236s] ​​​ ​All right, Darius, ​ ​​ ​​ ​get your BUTT in here!​ ​​
+[AFTER 238s] ​​​ ​Uhhh… OH! Okayyy!​ ​​
+[AFTER 238s] ​​​ ​Security!​ ​​
+
+Scale 0-10: 0 absent, 2-3 slight, 5 clearly present but ordinary, 7-8 strong, 10 exceptional. Fields: hook_strength (does the start grab attention), surprise, humor, chaos, action, suspense, emotional_reaction, visual_interest, unpredictability, replay_potential, shareability, story_clarity, standalone_context (understandable without the rest of the video), retention_potential, payoff_strength, clip_completeness, ending_quality, event_intensity. Booleans: understandable_without_full_video, strong_beginning, satisfying_payoff, suitable_for_vertical, requires_context, subtitles_would_help, suitable_for_15_60s_short, has_natural_cut_point, ending_encourages_replay. hook_type one of: challenge, crash, curiosity, explosion, failure, funny_dialogue, immediate_action, npc_behavior, other, police_chase, rare_discovery, reaction, suspense, unexpected_event, unusual_physics. event_category (list) from: car_crashes, challenges, cinematic_moments, comparison_content, destruction, easter_eggs, experiments, exploration, funny_moments, game_physics, gameplay_fails, glitches_and_bugs, hidden_secrets, insane_moments, missions, npc_chaos, npc_reactions, other, police_chases, rage_moments, rare_discoveries, rare_encounters, roleplay, shootouts, story_moments, streamer_reactions, unexpected_events, vehicle_chaos.
+
+Return ONLY one JSON object with this shape:
+{"fields": {"<field name>": {"value": <0-10 number | true/false | string | list | null>, "basis": "transcript|visual|both", "confidence": 0.0, "evidence": "short"}}, "label": {"value": "Strong|Moderate|Weak|Unclassified", "basis": "transcript|visual|both", "confidence": 0.0, "reason": "short"}, "uncertainties": ["..."], "needs_human_verification": ["..."]}
+Use label Unclassified whenever the evidence is not enough. Do not output Excellent.

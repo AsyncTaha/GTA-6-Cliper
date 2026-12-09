@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+yt-dlp
+numpy
+scipy
+opencv-python-headless
+imageio-ffmpeg
+faster-whisper
+google-genai
+requests
+pydantic

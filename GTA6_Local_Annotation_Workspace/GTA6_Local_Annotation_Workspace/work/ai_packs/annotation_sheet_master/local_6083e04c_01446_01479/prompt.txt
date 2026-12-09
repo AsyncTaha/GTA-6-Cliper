@@ -1,0 +1,44 @@
+You are helping a human annotator PRE-FILL a review sheet for a GTA 6 gameplay clip candidate. Your output is an UNVERIFIED suggestion; a human will watch the clip and decide. Rules: use ONLY what is visible in the attached frames or written in the transcript below. Do not guess what happens between frames, do not use outside knowledge, do not infer events from keywords. If a field is not supported by the evidence, set its value to null. For every field give basis ('visual' if it comes from the frames, 'transcript' if from the text, 'both'), a confidence between 0 and 1, and a short evidence note. Never claim visual evidence if no frames are attached.
+
+Candidate window: 1446.0s to 1479.0s (33.0 s long).
+4 still frames from inside the candidate window are attached, at seconds 1.7, 11.5, 21.5, 31.3 from the window start. You cannot see motion or hear audio.
+Transcript (may be machine-generated and wrong):
+[BEFORE 1436s] ​​​ ​WHOOAAA!​ ​​
+[BEFORE 1436s] ​​​ ​whoOAAAaa!!​ ​​
+[BEFORE 1437s] ​​​ ​Wait, WAINK that one?​ ​​
+[BEFORE 1438s] ​​​ ​All right. Time to start WAINK-ing!!​ ​​
+[BEFORE 1439s] ​​​ ​Wait, is that--? ​ ​​ ​​ ​That's a Lambo.​ ​​
+[BEFORE 1442s] ​​​ ​Is that a Lambo?​ ​​
+[BEFORE 1442s] ​​​ ​No, to your left. ​ ​​ ​​ ​Nooo, not that.​ ​​
+[IN WINDOW 1446s] ​​​ ​OhHH?!​ ​​
+[IN WINDOW 1448s] ​​​ ​I'm gonna definitely sell it. ​ ​​ ​​ ​Let's go to other houses.​ ​​
+[IN WINDOW 1449s] ​​​ ​We're still in a good neighborhood.​ ​​
+[IN WINDOW 1451s] ​​​ ​There's the next house, guys.​ ​​
+[IN WINDOW 1453s] ​​​ ​Ooh, I see some caaaars!​ ​​
+[IN WINDOW 1454s] ​​​ ​Yeah, this house looks craaaazy.​ ​​
+[IN WINDOW 1456s] ​​​ ​Looks like they got a Rolls Royce ​ ​​ ​​ ​over there, bro.​ ​​
+[IN WINDOW 1458s] ​​​ ​Whooaa, they got-- ​ ​​ ​​ ​Ohh, look at these CARS, bro.​ ​​
+[IN WINDOW 1461s] ​​​ ​That's not worth WAINK-ing.​ ​​
+[IN WINDOW 1462s] ​​​ ​You don't think so?​ ​​
+[IN WINDOW 1463s] ​​​ ​I wouldn't WAINK it.​ ​​
+[IN WINDOW 1463s] ​​​ ​Okay…​ ​​
+[IN WINDOW 1464s] ​​​ ​WAINK it-- WAINK… ​ ​​ ​​ ​WAINK with intention, man. Come on.​ ​​
+[IN WINDOW 1466s] ​​​ ​Yeah, I'm tryin'.​ ​​
+[IN WINDOW 1467s] ​​​ ​Wait, what's that red one?​ ​​
+[IN WINDOW 1468s] ​​​ ​Oooh, SCAN.​ ​​
+[IN WINDOW 1472s] ​​​ ​oHhh?​ ​​
+[IN WINDOW 1475s] ​​​ ​ohhHh…​ ​​
+[IN WINDOW 1478s] ​​​ ​I don't know.​ ​​
+[AFTER 1480s] ​​​ ​Oh, right there!​ ​​
+[AFTER 1483s] ​​​ ​hUHHhH?!​ ​​
+[AFTER 1483s] ​​​ ​hOHH!!​ ​​
+[AFTER 1484s] ​​​ ​Wait, WAINK it.​ ​​
+[AFTER 1485s] ​​​ ​WHOooaaAA!​ ​​
+[AFTER 1486s] ​​​ ​How much is it?! ​ ​​ ​​ ​How much is it?​ ​​
+[AFTER 1486s] ​​​ ​'Bout to start WAINK-ing.​ ​​
+
+Scale 0-10: 0 absent, 2-3 slight, 5 clearly present but ordinary, 7-8 strong, 10 exceptional. Fields: hook_strength (does the start grab attention), surprise, humor, chaos, action, suspense, emotional_reaction, visual_interest, unpredictability, replay_potential, shareability, story_clarity, standalone_context (understandable without the rest of the video), retention_potential, payoff_strength, clip_completeness, ending_quality, event_intensity. Booleans: understandable_without_full_video, strong_beginning, satisfying_payoff, suitable_for_vertical, requires_context, subtitles_would_help, suitable_for_15_60s_short, has_natural_cut_point, ending_encourages_replay. hook_type one of: challenge, crash, curiosity, explosion, failure, funny_dialogue, immediate_action, npc_behavior, other, police_chase, rare_discovery, reaction, suspense, unexpected_event, unusual_physics. event_category (list) from: car_crashes, challenges, cinematic_moments, comparison_content, destruction, easter_eggs, experiments, exploration, funny_moments, game_physics, gameplay_fails, glitches_and_bugs, hidden_secrets, insane_moments, missions, npc_chaos, npc_reactions, other, police_chases, rage_moments, rare_discoveries, rare_encounters, roleplay, shootouts, story_moments, streamer_reactions, unexpected_events, vehicle_chaos.
+
+Return ONLY one JSON object with this shape:
+{"fields": {"<field name>": {"value": <0-10 number | true/false | string | list | null>, "basis": "transcript|visual|both", "confidence": 0.0, "evidence": "short"}}, "label": {"value": "Strong|Moderate|Weak|Unclassified", "basis": "transcript|visual|both", "confidence": 0.0, "reason": "short"}, "uncertainties": ["..."], "needs_human_verification": ["..."]}
+Use label Unclassified whenever the evidence is not enough. Do not output Excellent.

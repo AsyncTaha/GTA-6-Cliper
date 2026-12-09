@@ -1,0 +1,8 @@
+aa6822f3cdf5fa4dc88b84108f1107b8  wslib.py
+7489b6c0d8407a4eace751b2c5bd625d  register_videos.py
+8b4f647b6b1f81c2ab9cfc904bfcbaf1  import_transcripts.py
+50717f2f7c3a8bb82ef42d05b0ebf289  transcribe_local.py
+f677ff2489cc7058d5ad423f86399668  audio_peaks.py
+dfab2f70edbfc5a5f0b543383eddc248  build_queue.py
+4be614c7e9ad1e13c4bf9693c49ce0bb  validate_annotations.py
+9ff82fa2a138755bd75f2420f2ff8dd5  progress_report.py

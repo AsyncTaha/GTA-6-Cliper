@@ -1,0 +1,60 @@
+# Environment variables & secrets (NEVER commit)
+.env
+.env.*
+*.env
+*.key
+*.pem
+*.p12
+*.pfx
+*.secret
+secrets.*
+credentials*
+*api_key*
+*token*
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Large media, binaries & generated outputs
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+*.flv
+*.ts
+*.wav
+*.mp3
+*.m4a
+*.zip
+
+# AI_Full_Application runtime artifacts & ffmpeg binary
+AI_Full_Application/bin/
+AI_Full_Application/output/
+
+# GTA6_Local_Annotation_Workspace runtime media & temporary logs
+**/inputs/videos/
+**/work/frames/
+**/work/clips*/
+**/work/audio_peaks/
+**/work/ai_packs/**/*.jpg
+**/work/ai_packs/**/*.png
+**/gemini_error.txt
+**/claude_response.json
+**/my_answers.jsonl
+*.bak
+*.gemini_backup
+*.prompt_backup

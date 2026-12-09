@@ -1,0 +1,4 @@
+﻿review_priority,segment_id,start_hms,start_seconds,end_seconds,ai_status,evidence_basis,ai_suggested_label,ai_overall_confidence,fields_prefilled,fields_withheld,timing_flags,needs_human_verification
+1,SAMPLE_fixture1_00020_00040,0:00:20,20,40,"ERROR:provider:http_500: {""error"": ""scripted failure""}",transcript+visual,,,,,,"http_500: {""error"": ""scripted failure""}"
+2,SAMPLE_fixture1_00000_00020,0:00:00,0,20,AI_UNVERIFIED,transcript+visual,Strong,0.85,hook_strength|payoff_strength|standalone_context|clip_completeness|surprise|hook_type|event_category|clip_quality_label,,,ALL prefilled values are unverified AI suggestions - watch the clip ; label ; scripted: check start/end
+3,SAMPLE_fixture1_00010_00030,0:00:10,10,30,AI_UNVERIFIED,transcript+visual,,0.50,humor,hook_strength:below_min_confidence_0.5,,ALL prefilled values are unverified AI suggestions - watch the clip ; withheld:hook_strength

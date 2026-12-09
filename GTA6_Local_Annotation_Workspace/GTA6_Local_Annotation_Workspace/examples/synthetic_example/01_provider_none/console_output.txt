@@ -1,0 +1,11 @@
+provider: none -> no AI analysis; preparing frames, transcript context and the review report only.
+  frame backend: av+pillow
+batch: 3 row(s) | to process now: 3 | skipped (already annotated by a human): 0
+  [1/3] SAMPLE_fixture1_00000_00020: NO_AI_ANALYSIS  frames=4 transcript=yes
+  [2/3] SAMPLE_fixture1_00010_00030: NO_AI_ANALYSIS  frames=4 transcript=yes
+  [3/3] SAMPLE_fixture1_00020_00040: NO_AI_ANALYSIS  frames=4 transcript=yes
+  status counts this run: {'NO_AI_ANALYSIS': 3}
+  pre-annotated sheet: /tmp/tmph5oi7wul/01_provider_none/work/preannotated/batch_001_preannotated.csv
+  review report:       /tmp/tmph5oi7wul/01_provider_none/work/review/batch_001_review_report.html
+  review queue (csv):  /tmp/tmph5oi7wul/01_provider_none/work/review/batch_001_review_queue.csv
+  peak memory (this process): 55 MB

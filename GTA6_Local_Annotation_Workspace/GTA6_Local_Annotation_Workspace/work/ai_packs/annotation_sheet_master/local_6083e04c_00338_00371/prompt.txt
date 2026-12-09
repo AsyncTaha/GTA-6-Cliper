@@ -1,0 +1,56 @@
+You are helping a human annotator PRE-FILL a review sheet for a GTA 6 gameplay clip candidate. Your output is an UNVERIFIED suggestion; a human will watch the clip and decide. Rules: use ONLY what is visible in the attached frames or written in the transcript below. Do not guess what happens between frames, do not use outside knowledge, do not infer events from keywords. If a field is not supported by the evidence, set its value to null. For every field give basis ('visual' if it comes from the frames, 'transcript' if from the text, 'both'), a confidence between 0 and 1, and a short evidence note. Never claim visual evidence if no frames are attached.
+
+Candidate window: 338.0s to 371.0s (33.0 s long).
+4 still frames from inside the candidate window are attached, at seconds 1.6, 11.6, 21.4, 31.4 from the window start. You cannot see motion or hear audio.
+Transcript (may be machine-generated and wrong):
+[BEFORE 327s] ​​​ ​Ohh, that's another cop.​ ​​
+[BEFORE 328s] ​​​ ​And… JUKE!​ ​​
+[BEFORE 330s] ​​​ ​ohH! OH! OHHhh!​ ​​
+[BEFORE 331s] ​​​ ​Ohhh…​ ​​
+[BEFORE 331s] ​​​ ​By the way, this is THREE stars.​ ​​
+[BEFORE 332s] ​​​ ​oooh… OOOH…​ ​​
+[BEFORE 333s] ​​​ ​Three stars is craaazy right now.​ ​​
+[BEFORE 335s] ​​​ ​Press and hold R to, uhhh…​ ​​
+[BEFORE 337s] ​​​ ​Uhh, R to gas?​ ​​
+[IN WINDOW 339s] ​​​ ​Behind you--​ ​​
+[IN WINDOW 339s] ​​​ ​Wait, why would you do that?!​ ​​
+[IN WINDOW 340s] ​​​ ​NoOO!​ ​​
+[IN WINDOW 341s] ​​​ ​I, like--​ ​​
+[IN WINDOW 341s] ​​​ ​DARIUS!! NOOO hO HO!​ ​​
+[IN WINDOW 342s] ​​​ ​Dariussss!​ ​​
+[IN WINDOW 343s] ​​​ ​That was--​ ​​
+[IN WINDOW 344s] ​​​ ​Duuude!​ ​​
+[IN WINDOW 344s] ​​​ ​Get out the car, ​ ​​ ​​ ​get outta the car!​ ​​
+[IN WINDOW 345s] ​​​ ​hEH HEE HEH!​ ​​
+[IN WINDOW 347s] ​​​ ​All right, we're good.​ ​​
+[IN WINDOW 347s] ​​​ ​You guys, I think this is good.​ ​​
+[IN WINDOW 348s] ​​​ ​You get to the boat.​ ​​
+[IN WINDOW 349s] ​​​ ​Get to their boat ​ ​​ ​​ ​and steal their boat,​ ​​
+[IN WINDOW 350s] ​​​ ​you can drive away.​ ​​
+[IN WINDOW 352s] ​​​ ​There's a boat right here!!​ ​​
+[IN WINDOW 352s] ​​​ ​Oh my God, YES. ​ ​​ ​​ ​Take theirs, take theirs.​ ​​
+[IN WINDOW 353s] ​​​ ​Awh, they're fishing!​ ​​
+[IN WINDOW 355s] ​​​ ​Ohhoo ho!! My God!​ ​​
+[IN WINDOW 358s] ​​​ ​Make-- Yeah, make that.​ ​​
+[IN WINDOW 359s] ​​​ ​Yeaaaah, get outta there!​ ​​
+[IN WINDOW 361s] ​​​ ​Ohh my, God, ​ ​​ ​​ ​they got the helicopter out.​ ​​
+[IN WINDOW 363s] ​​​ ​This is BAD.​ ​​
+[IN WINDOW 364s] ​​​ ​Bro, this boat doesn't turn.​ ​​
+[IN WINDOW 365s] ​​​ ​I'm afraid to say you are surrounded.​ ​​
+[IN WINDOW 368s] ​​​ ​This is baddd.​ ​​
+[IN WINDOW 369s] ​​​ ​What do you do to get away ​ ​​ ​​ ​from the helicopters?​ ​​
+[IN WINDOW 371s] ​​​ ​I think we need to get back ​ ​​ ​​ ​on the road somehow.​ ​​
+[AFTER 372s] ​​​ ​Yeah, you can--​ ​​
+[AFTER 373s] ​​​ ​So there's a road straight ​ ​​ ​​ ​to your right.​ ​​
+[AFTER 375s] ​​​ ​Yeah, I was about to say, just go to ​ ​​ ​​ ​the road and get in the car if you can.​ ​​
+[AFTER 377s] ​​​ ​Oh, goshhh.​ ​​
+[AFTER 378s] ​​​ ​Please be careful. ​ ​​ ​​ ​PLEASE be careful.​ ​​
+[AFTER 379s] ​​​ ​Oh, dude, they're EVERYWHERE.​ ​​
+[AFTER 380s] ​​​ ​We're dead. We're dead.​ ​​
+[AFTER 381s] ​​​ ​OHhHhhh…​ ​​
+
+Scale 0-10: 0 absent, 2-3 slight, 5 clearly present but ordinary, 7-8 strong, 10 exceptional. Fields: hook_strength (does the start grab attention), surprise, humor, chaos, action, suspense, emotional_reaction, visual_interest, unpredictability, replay_potential, shareability, story_clarity, standalone_context (understandable without the rest of the video), retention_potential, payoff_strength, clip_completeness, ending_quality, event_intensity. Booleans: understandable_without_full_video, strong_beginning, satisfying_payoff, suitable_for_vertical, requires_context, subtitles_would_help, suitable_for_15_60s_short, has_natural_cut_point, ending_encourages_replay. hook_type one of: challenge, crash, curiosity, explosion, failure, funny_dialogue, immediate_action, npc_behavior, other, police_chase, rare_discovery, reaction, suspense, unexpected_event, unusual_physics. event_category (list) from: car_crashes, challenges, cinematic_moments, comparison_content, destruction, easter_eggs, experiments, exploration, funny_moments, game_physics, gameplay_fails, glitches_and_bugs, hidden_secrets, insane_moments, missions, npc_chaos, npc_reactions, other, police_chases, rage_moments, rare_discoveries, rare_encounters, roleplay, shootouts, story_moments, streamer_reactions, unexpected_events, vehicle_chaos.
+
+Return ONLY one JSON object with this shape:
+{"fields": {"<field name>": {"value": <0-10 number | true/false | string | list | null>, "basis": "transcript|visual|both", "confidence": 0.0, "evidence": "short"}}, "label": {"value": "Strong|Moderate|Weak|Unclassified", "basis": "transcript|visual|both", "confidence": 0.0, "reason": "short"}, "uncertainties": ["..."], "needs_human_verification": ["..."]}
+Use label Unclassified whenever the evidence is not enough. Do not output Excellent.

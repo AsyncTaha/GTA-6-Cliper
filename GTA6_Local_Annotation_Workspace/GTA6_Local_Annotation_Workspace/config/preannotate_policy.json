@@ -1,0 +1,19 @@
+{
+  "_note": "Guardrails for AI-assisted PRE-annotation. AI output is always an UNVERIFIED suggestion for a human reviewer. Change values deliberately; nothing here changes the annotation schema or the validator.",
+  "max_ai_label": "Strong",
+  "min_label_confidence": 0.6,
+  "min_field_confidence": 0.5,
+  "require_frames_for_label": true,
+  "min_frames_for_label": 3,
+  "require_transcript_for_label": true,
+  "transcript_only_confidence_cap": 0.5,
+  "transcript_only_allowed_fields": ["humor", "emotional_reaction", "story_clarity", "subtitles_would_help"],
+  "never_fill_fields": ["annotator_id", "annotation_date", "evidence_type_used", "label_confidence", "adjust_start_seconds", "adjust_end_seconds",
+                         "time_to_hook_seconds", "audio_interest", "has_dead_time", "notes"],
+  "speculative_fields": ["replay_potential", "retention_potential", "shareability"],
+  "prefill_speculative_fields": false,
+  "text_fields": ["main_event", "event_description", "setup", "payoff"],
+  "prefill_text_fields": false,
+  "frames": {"count": 4, "width": 448, "jpeg_quality": 80, "context_before_seconds": 10, "context_after_seconds": 10, "max_transcript_chars": 1800},
+  "high_unchanged_rate_warning": 0.9
+}
